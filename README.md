@@ -1,2 +1,4 @@
 # Technical_Projects_PDFs
 Technical drawings and real-world process documents showcasing professional experiences in architecture and business analysis.
+
+https://public.tableau.com/app/profile/s.morimune/viz/ToyStoreAnalysisv3/Dashboard1
